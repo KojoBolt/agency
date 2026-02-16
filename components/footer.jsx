@@ -13,15 +13,16 @@ export default function Footer() {
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-14">
                 <div className="sm:col-span-2 lg:col-span-1">
                     <a href="#!">
-                        <Image className="h-9 w-auto" src="/assets/logo.svg" width={138} height={36} alt="logo" />
+                        <Image className="h-9 w-auto" src="/assets/agency.png" width={138} height={36} alt="logo" />
                     </a>
-                    <p className="text-sm/7 mt-6">PrebuiltUI is a free and open-source UI component library with over 300+ beautifully crafted, customizable components built with Tailwind CSS.</p>
+                    <p className="text-sm/7 mt-6">We help startups and businesses turn their ideas into functional websites, mobile apps, and memorable brands.</p>
                 </div>
                 <div className="flex flex-col lg:items-center lg:justify-center">
                     <div className="flex flex-col text-sm space-y-2.5">
                         <h2 className="font-semibold mb-5 text-white">Company</h2>
                         <a className="hover:text-slate-500 transition" href="#">About us</a>
-                        <a className="hover:text-slate-500 transition" href="#">Careers<span className="text-xs text-white bg-indigo-600 rounded-md ml-2 px-2 py-1">We’re hiring!</span></a>
+                        <a className="hover:text-slate-500 transition" href="#">Careers</a>
+                        {/* <span className="text-xs text-white bg-indigo-600 rounded-md ml-2 px-2 py-1">We’re hiring!</span> */}
                         <a className="hover:text-slate-500 transition" href="#">Contact us</a>
                         <a className="hover:text-slate-500 transition" href="#">Privacy policy</a>
                     </div>
@@ -38,7 +39,8 @@ export default function Footer() {
                 </div>
             </div>
             <p className="py-4 text-center border-t mt-6 border-slate-700">
-                Copyright 2025 © <a href="https://prebuiltui.com?utm_source=agentix" target="_blank">PrebuiltUI</a> • Distributed by <a href="https://themewagon.com" target="_blank">ThemeWagon</a> • All Right Reserved.
+                Copyright 2025 © <a href="#" target="_blank">Alx</a>  • All Right Reserved.
+                {/* • Distributed by <a href="https://themewagon.com" target="_blank">ThemeWagon</a> */}
             </p>
         </motion.footer>
     );

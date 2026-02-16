@@ -3,17 +3,17 @@ import { motion } from "framer-motion";
 
 export default function OurTestimonials() {
     const testimonials = [
-        { quote: "Super clean and easy to use. These Tailwind + React components saved me hours of dev time!", name: "Richard Nelson", role: "AI Content Marketer", image: "https://images.unsplash.com/photo-1633332755192-727a05c4013d?q=80&w=200", },
-        { quote: "The design quality is top-notch. Perfect balance between simplicity and style. Highly recommend!", name: "Sophia Martinez", role: "UI/UX Designer", image: "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?q=80&w=200", },
-        { quote: "Absolutely love the reusability of these components. My workflow feels 10x faster now.", name: "Ethan Roberts", role: "Frontend Developer", image: "https://images.unsplash.com/photo-1527980965255-d3b416303d12?w=200&auto=format&fit=crop&q=60", },
-        { quote: "Clean, elegant, and efficient. These components are a dream for any modern web developer.", name: "Isabella Kim", role: "Product Designer", image: "https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?w=200&auto=format&fit=crop&q=60", },
-        { quote: "I've tried dozens of UI kits, but this one just feels right. Everything works seamlessly.", name: "Liam Johnson", role: "Software Engineer", image: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?q=80&w=100&h=100&auto=format&fit=crop", },
-        { quote: "Brilliantly structured components with clean, modern styling. Makes development a joy!", name: "Ava Patel", role: "Full Stack Developer", image: "https://raw.githubusercontent.com/prebuiltui/prebuiltui/main/assets/userImage/userImage1.png", },
+        { quote: "Working with this team was one of the best decisions we made for our business. They built our website exactly how we envisioned it and even improved on ideas we had. The whole process was smooth from start to finish.", name: "Daniel Mensah", role: "Business Owner", image: "images/1.jpg", },
+        { quote: "We needed a mobile app for our startup and they delivered beyond our expectations. The app runs smoothly and our customers love the user experience", name: "Sarah Thompson", role: "Startup Founder", image: "/images/2.jpg", },
+        { quote: "Their attention to detail and professionalism really stood out. They redesigned our company website and now it looks modern, loads faster, and converts better.", name: "Ethan Roberts", role: "Marketing Manager", image: "https://images.unsplash.com/photo-1527980965255-d3b416303d12?w=200&auto=format&fit=crop&q=60", },
+        { quote: "The branding they created for our business gave us a whole new identity. We've received so many compliments from clients since the launch.", name: "Isabella Kim", role: "CEO", image: "https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?w=200&auto=format&fit=crop&q=60", },
+        { quote: "From planning to deployment, everything was handled professionally. I’d definitely recommend them to anyone looking to build a reliable web platform.", name: "Liam Johnson", role: "Product Manager", image: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?q=80&w=100&h=100&auto=format&fit=crop", },
+        { quote: "Brilliantly structured components with clean, modern styling. Makes development a joy!", name: "Ava Patel", role: "Product Manager", image: "https://raw.githubusercontent.com/prebuiltui/prebuiltui/main/assets/userImage/userImage1.png", },
     ];
 
     return (
         <section className="flex flex-col items-center" id="testimonials">
-            <SectionTitle title="Our testimonials" description="A visual collection of our most recent works - each piece crafted with intention, emotion, and style." />
+            <SectionTitle title="Our testimonials" description="What our clients say about working with us." />
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-18 max-w-6xl mx-auto">
                 {testimonials.map((testimonial, index) => (
                     <motion.div key={testimonial.name} className="group border border-slate-800 p-6 rounded-xl"

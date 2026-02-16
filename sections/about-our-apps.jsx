@@ -23,8 +23,8 @@ export default function AboutOurApps() {
         },
     ];
     return (
-        <section className="flex flex-col items-center" id="about">
-            <SectionTitle title="About our apps" description="A visual collection of our most recent works - each piece crafted with intention, emotion, and style." />
+        <section className="flex flex-col items-center" id="projects">
+            <SectionTitle title="Some of our projects" description="A visual collection of our most recent works - each piece crafted with intention, emotion, and style." />
             <div className="relative max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 px-8 md:px-0 mt-18">
                 {sectionData.map((data, index) => (
                     <motion.div key={data.title} className={data.className}

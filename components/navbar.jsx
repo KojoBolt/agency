@@ -10,12 +10,12 @@ export default function Navbar() {
     const [isMenuOpen, setIsMenuOpen] = useState(false);
     const navlinks = [
         {
-            href: "#creations",
-            text: "Creations",
+            href: "#services",
+            text: "Services",
         },
         {
-            href: "#about",
-            text: "About",
+            href: "#projects",
+            text: "Projects",
         },
         {
             href: "#testimonials",
@@ -35,7 +35,7 @@ export default function Navbar() {
                 transition={{ type: "spring", stiffness: 250, damping: 70, mass: 1 }}
             >
                 <a href="#!">
-                    <Image className="h-9 w-auto" src="/assets/logo.svg" width={138} height={36} alt="logo" />
+                    <Image className="h-9 w-auto" src="/assets/agency.png" width={138} height={36} alt="logo" />
                 </a>
 
                 <div className="hidden lg:flex items-center gap-8 transition duration-500">
@@ -48,11 +48,11 @@ export default function Navbar() {
 
                 <div className="hidden lg:block space-x-3">
                     <button className="px-6 py-2 bg-indigo-600 hover:bg-indigo-700 transition text-white rounded-md active:scale-95">
-                        Get started
+                       Start a Project
                     </button>
-                    <button className="hover:bg-slate-300/20 transition px-6 py-2 border border-slate-400 rounded-md active:scale-95">
+                    {/* <button className="hover:bg-slate-300/20 transition px-6 py-2 border border-slate-400 rounded-md active:scale-95">
                         Login
-                    </button>
+                    </button> */}
                 </div>
                 <button onClick={() => setIsMenuOpen(true)} className="lg:hidden active:scale-90 transition">
                     <MenuIcon className="size-6.5" />

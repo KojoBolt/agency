@@ -12,10 +12,10 @@ const poppins = Poppins({
 });
 
 export const metadata = {
-    title: "agentix - PrebuiltUI",
-    description: "Agentix is a prebuilt UI template for AI-powered SaaS applications.",
+    title: "alx - Web, Mobile App, and Branding Agency",
+    description: "We are a creative agency specializing in web development, mobile app development, and branding. We help startups and businesses turn their ideas into functional websites, mobile apps, and memorable brands.",
     appleWebApp: {
-        title: "agentix",
+        title: "alx",
     },
 };
 
